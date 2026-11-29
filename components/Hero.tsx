@@ -17,6 +17,7 @@ export default function Hero({
   eyebrow,
   facts,
   badge,
+  imageFooter,
 }: {
   title: string
   subtitle?: string
@@ -28,6 +29,8 @@ export default function Hero({
   facts?: { label: string; value: string }[]
   /** Etichetta flottante sulla foto. */
   badge?: { value: string; label: string }
+  /** Elemento allineato a destra sotto la foto (es. tasto condividi negli articoli). */
+  imageFooter?: React.ReactNode
 }) {
   return (
     <section className="relative isolate overflow-hidden bg-gradient-to-b from-surface/70 via-cream to-cream">
@@ -39,7 +42,6 @@ export default function Hero({
         <div>
           {eyebrow ? (
             <Reveal as="p" y={12} className="mb-5 text-xs font-semibold uppercase tracking-[0.22em] text-brand/70">
-              <span className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-peach align-middle" aria-hidden />
               {eyebrow}
             </Reveal>
           ) : null}
@@ -73,6 +75,7 @@ export default function Hero({
         </div>
 
         {/* Niente Reveal qui: la foto è l'elemento LCP e deve essere visibile subito. */}
+        <div>
         <div className="relative">
           <div className="absolute -inset-6 -z-10 rounded-[3rem] bg-gradient-to-br from-peach/35 via-transparent to-brand/20 blur-2xl" aria-hidden />
           <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] shadow-card ring-1 ring-black/5">
@@ -86,6 +89,9 @@ export default function Hero({
               <p className="mt-1 text-xs text-gray-600">{badge.label}</p>
             </div>
           ) : null}
+        </div>
+        {/* Fuori dal riquadro della foto: l'alone sfumato resta solo dietro l'immagine. */}
+        {imageFooter ? <div className="mt-4 flex justify-end">{imageFooter}</div> : null}
         </div>
       </div>
     </section>

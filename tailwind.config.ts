@@ -22,8 +22,8 @@ const config: Config = {
         cream: 'rgb(var(--cream) / <alpha-value>)',
       },
       fontFamily: {
-        sans: ['var(--font-inter)', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        display: ['var(--font-fraunces)', 'Georgia', 'Cambria', 'serif'],
+        sans: ['var(--font-body)', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['var(--font-heading)', 'Georgia', 'Cambria', 'serif'],
       },
       container: {
         center: true,

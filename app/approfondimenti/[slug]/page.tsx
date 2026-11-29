@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import Hero from '@/components/Hero'
 import Reveal from '@/components/motion/Reveal'
+import ShareButton from '@/components/ShareButton'
 import { ARTICLES, getArticle, formatDate, readingTime } from '@/lib/articles'
 import { getService } from '@/lib/services'
 import { getWhatsAppUrl, SITE_URL } from '@/lib/constants'
@@ -54,13 +55,14 @@ export default function ArticlePage({ params }: Params) {
         subtitle={a.description}
         primary={{ label: service ? `Prenota: ${service.title}` : 'Prenota su WhatsApp', href: wa, variant: 'whatsapp' }}
         imageUrl={a.image}
+        imageFooter={<ShareButton url={`${SITE_URL}/approfondimenti/${a.slug}`} title={a.title} />}
         facts={[
           { label: 'Pubblicato', value: formatDate(a.date) },
           { label: 'Lettura', value: `${readingTime(a)} min` },
         ]}
       />
 
-      <article className="container max-w-2xl py-14 md:py-20">
+      <article className="container max-w-2xl pb-14 pt-6 md:py-20">
         <p className="text-xl leading-relaxed text-gray-800">{a.intro}</p>
 
         {a.sections.map((s) => (

@@ -20,9 +20,9 @@ export default function ContattiPage() {
           <ul className="mt-4 space-y-2 text-gray-700">
             <li>
               <span className="font-semibold">Telefono:</span>{' '}
-              <a className="underline" href={`tel:${PHONE.replace(/\s/g, '')}`}>{PHONE}</a>
+              <a className="whitespace-nowrap underline" href={`tel:${PHONE.replace(/\s/g, '')}`}>{PHONE}</a>
               {' · '}
-              <a className="underline" href={`tel:${PHONE_2.replace(/\s/g, '')}`}>{PHONE_2}</a>
+              <a className="whitespace-nowrap underline" href={`tel:${PHONE_2.replace(/\s/g, '')}`}>{PHONE_2}</a>
             </li>
             <li>
               <span className="font-semibold">WhatsApp:</span>{' '}

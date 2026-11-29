@@ -26,9 +26,9 @@ export default function Footer() {
             <h4 className="text-sm font-semibold uppercase tracking-wider text-brand/70">Contatti</h4>
             <ul className="mt-2 space-y-2 text-sm text-gray-700">
               <li>
-                Tel: <a className="underline" href={`tel:${PHONE.replace(/\s/g, '')}`}>{PHONE}</a>
+                Tel: <a className="whitespace-nowrap underline" href={`tel:${PHONE.replace(/\s/g, '')}`}>{PHONE}</a>
                 {' · '}
-                <a className="underline" href={`tel:${PHONE_2.replace(/\s/g, '')}`}>{PHONE_2}</a>
+                <a className="whitespace-nowrap underline" href={`tel:${PHONE_2.replace(/\s/g, '')}`}>{PHONE_2}</a>
               </li>
               <li>
                 WhatsApp: <a className="underline" href={WHATSAPP_BASE_URL}>Chatta con noi</a>
