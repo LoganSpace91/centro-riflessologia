@@ -16,6 +16,100 @@ export type Article = {
 /** Più recenti per primi. Per aggiungere un articolo basta un nuovo oggetto qui. */
 export const ARTICLES: Article[] = [
   {
+    slug: 'riflessologia-plantare-benefici-controindicazioni',
+    title: 'Riflessologia plantare: benefici, controindicazioni e a cosa serve davvero',
+    description:
+      'A cosa serve la riflessologia plantare, quali benefici puoi aspettarti, quando è meglio rimandarla e cosa succede durante e dopo una seduta. Una guida chiara, senza promesse miracolose.',
+    keywords: [
+      'riflessologia plantare benefici',
+      'riflessologia plantare controindicazioni',
+      'riflessologia plantare a cosa serve',
+      'riflessologia plantare fa male',
+      'riflessologia plantare prima volta',
+      'riflessologia plantare San Bonifacio',
+    ],
+    date: '2026-12-07',
+    image: '/images/riflessologia-piede-mani.jpg',
+    service: 'massaggio-riflessologia-corpo',
+    intro:
+      'Chi si avvicina alla riflessologia plantare per la prima volta di solito ha tre domande: a cosa serve, cosa si sente e se ci sono casi in cui è meglio non farla. In rete si trova di tutto, da chi la presenta come una cura per ogni disturbo a chi la liquida come inutile. Proviamo a fare chiarezza, con onestà.',
+    sections: [
+      {
+        heading: 'Che cos’è la riflessologia plantare',
+        paragraphs: [
+          'È una tecnica manuale che lavora sui piedi con pressioni mirate, eseguite soprattutto con il pollice e le dita. Si basa sull’idea che sul piede si possa leggere una mappa dell’intero corpo: ogni zona del piede corrisponde, per riflesso, a un organo o a una parte del corpo.',
+          'Non è un massaggio estetico e non è un trattamento medico. È una pratica di benessere: lo scopo è favorire un rilassamento profondo e aiutare la persona a ritrovare il proprio equilibrio.',
+        ],
+      },
+      {
+        heading: 'A cosa serve: i benefici che si possono aspettare',
+        paragraphs: [
+          'Il beneficio più riferito da chi la prova è anche il più semplice: un rilassamento profondo, spesso più intenso di quanto ci si aspetti da un trattamento “solo ai piedi”. Molte persone descrivono anche:',
+        ],
+        list: [
+          'Una sensazione di leggerezza e di calore, soprattutto a gambe e piedi.',
+          'Mente più calma e respiro più lento, già durante la seduta.',
+          'Un riposo migliore nelle notti successive.',
+          'Meno tensione accumulata nei periodi di stress o di stanchezza.',
+          'Un momento tutto per sé, in cui il corpo smette di “fare” e può ascoltarsi.',
+        ],
+      },
+      {
+        heading: 'Cosa dice la ricerca',
+        paragraphs: [
+          'È giusto essere onesti: gli studi sulla riflessologia sono ancora pochi e spesso piccoli. Alcuni osservano effetti positivi su ansia, stress percepito e qualità della vita, soprattutto in gravidanza; le revisioni più rigorose però concludono che le prove non sono ancora solide abbastanza da trarre conclusioni certe.',
+          'Per questo non troverai qui promesse di guarigione. La riflessologia plantare non cura malattie e non sostituisce visite, esami o terapie. Può affiancarli come momento di rilassamento e di cura di sé, ed è così che la proponiamo in studio.',
+        ],
+      },
+      {
+        heading: 'Controindicazioni: quando è meglio rimandare',
+        paragraphs: [
+          'La riflessologia plantare è una pratica dolce, ma ci sono situazioni in cui è meglio aspettare o non farla affatto:',
+        ],
+        list: [
+          'Trombosi, flebite o sospetto di coaguli nelle gambe.',
+          'Febbre, influenza o infezioni in corso.',
+          'Ferite, fratture, distorsioni recenti o infiammazioni a piede e caviglia.',
+          'Micosi, verruche o altre infezioni della pelle del piede.',
+          'Un attacco di gotta in corso.',
+          'Interventi chirurgici recenti, finché il medico non dà il via libera.',
+        ],
+      },
+      {
+        heading: 'Quando parlarne prima con il medico',
+        paragraphs: [
+          'In altri casi la riflessologia si può fare, ma con qualche attenzione in più e dopo averne parlato con chi ti segue:',
+        ],
+        list: [
+          'Gravidanza, soprattutto nei primi mesi: si usano manualità adattate e si concorda il momento con ginecologo o ostetrica.',
+          'Diabete, in particolare se c’è ridotta sensibilità o cattiva circolazione ai piedi.',
+          'Malattie del cuore o pressione non controllata.',
+          'Terapie oncologiche in corso.',
+          'Qualsiasi condizione per cui stai seguendo una cura e hai un dubbio.',
+        ],
+      },
+      {
+        heading: 'Fa male? Cosa si sente durante la seduta',
+        paragraphs: [
+          'No, non deve fare male. La pressione viene adattata alla persona: alcuni punti possono risultare più sensibili di altri, ed è una sensazione che di solito si attenua mentre il trattamento procede. Se qualcosa dà fastidio basta dirlo, e la pressione si alleggerisce.',
+          'Si sta sdraiati e vestiti, si tolgono solo scarpe e calze. Molte persone si addormentano: è un buon segno, vuol dire che il corpo si sta lasciando andare.',
+        ],
+      },
+      {
+        heading: 'Dopo il trattamento',
+        paragraphs: [
+          'Nelle ore successive alcune persone si sentono molto rilassate, a volte un po’ assonnate; altre notano di dover andare in bagno più spesso o di avere più sete. Sono sensazioni passeggere. Il consiglio è semplice: bere acqua, evitare impegni pesanti subito dopo e, se puoi, concederti una serata tranquilla.',
+        ],
+      },
+      {
+        heading: 'Ogni quanto farla',
+        paragraphs: [
+          'Non c’è una regola uguale per tutti. Chi la sceglie per staccare dallo stress spesso si trova bene con una seduta ogni due o tre settimane, altri preferiscono un appuntamento al mese o nei cambi di stagione. Ne parliamo insieme al primo incontro, in base a come stai e a cosa cerchi.',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'inverno-elemento-acqua',
     title: 'Inverno ed elemento Acqua: perché d’inverno abbiamo bisogno di rallentare',
     description:
