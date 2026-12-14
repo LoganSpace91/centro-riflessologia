@@ -43,10 +43,7 @@ export default function ServicePage({ params }: Params) {
         primary={{ label: 'Prenota su WhatsApp', href: wa, variant: 'whatsapp' }}
         secondary={{ label: 'Scrivi su Instagram', href: INSTAGRAM_URL, variant: 'instagram' }}
         imageUrl={s.image}
-        facts={[
-          { label: 'Durata', value: s.duration },
-          { label: 'Prezzo', value: s.price },
-        ]}
+        facts={[{ label: 'Durata', value: s.duration }]}
       />
 
       <div className="container grid gap-14 py-14 md:py-20 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-16">
@@ -123,12 +120,7 @@ export default function ServicePage({ params }: Params) {
                 <dt className="text-gray-600">Durata</dt>
                 <dd className="font-semibold text-brand">{s.duration}</dd>
               </div>
-              <div className="flex justify-between py-3">
-                <dt className="text-gray-600">Prezzo</dt>
-                <dd className="font-display text-xl font-semibold text-brand">{s.price}</dd>
-              </div>
             </dl>
-            {s.priceNote ? <p className="mt-3 text-sm leading-relaxed text-gray-600">{s.priceNote}</p> : null}
             <a className="btn-whatsapp mt-6 w-full" href={wa}>
               Prenota su WhatsApp
             </a>

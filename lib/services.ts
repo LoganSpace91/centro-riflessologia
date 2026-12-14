@@ -12,8 +12,6 @@ export type Service = {
   keywords: string[]
   waMessage: string
   duration: string
-  price: string
-  priceNote?: string
   about: { heading: string; text: string }[]
   benefits?: { title: string; items: string[] }
   how: string
@@ -35,8 +33,6 @@ export const SERVICES: Service[] = [
     keywords: ['Massaggio', 'Riflessologia', 'piedi', 'professionisti', 'San Bonifacio', 'Riflessologia plantare Verona'],
     waMessage: 'Vorrei prenotare il massaggio corpo con riflessologia plantare',
     duration: '45 min',
-    price: '50€',
-    priceNote: 'Possibilità di percorsi personalizzati su richiesta.',
     about: [
       {
         heading: "Cos'è la riflessologia plantare",
@@ -85,8 +81,6 @@ export const SERVICES: Service[] = [
     ],
     waMessage: 'Ciao Danya, vorrei informazioni sul percorso di riflessologia per fertilità e gravidanza',
     duration: 'Percorso su misura',
-    price: 'Su richiesta',
-    priceNote: 'Il percorso si definisce dopo un primo colloquio conoscitivo, anche di coppia.',
     about: [
       {
         heading: 'Quando il corpo è pronto, ma il bambino non arriva',
@@ -147,8 +141,6 @@ export const SERVICES: Service[] = [
     ],
     waMessage: 'Ciao Danya, vorrei prenotare un massaggio sportivo emozionale (pre/post gara)',
     duration: 'Su misura',
-    price: 'Su richiesta',
-    priceNote: 'Possiamo organizzare un ciclo di sedute intorno alla tua preparazione e alle date di gara.',
     about: [
       {
         heading: 'Non è solo una questione di muscoli',
@@ -199,7 +191,6 @@ export const SERVICES: Service[] = [
     keywords: ['Massaggio', 'piedi', 'San Bonifacio', 'professionisti'],
     waMessage: 'Prenotazione Massaggio parziale/bambino',
     duration: '25–30 min',
-    price: '35€',
     about: [
       {
         heading: "Un massaggio d'amore, delicato e rispettoso",
@@ -237,8 +228,6 @@ export const SERVICES: Service[] = [
     keywords: ['Massaggio', 'San Bonifacio', 'professionisti'],
     waMessage: 'Prenotazione ALIUS corpo',
     duration: '60 min',
-    price: '60€',
-    priceNote: 'Percorsi mirati su aree specifiche possono prevedere trattamenti da 70€ con prodotti intensivi personalizzati.',
     about: [
       {
         heading: 'Un percorso delicato e mirato per prendersi cura di sé',
@@ -269,8 +258,6 @@ export const SERVICES: Service[] = [
     keywords: ['Trattamento viso', 'San Bonifacio', 'professionisti'],
     waMessage: 'Prenotazione ALIUS viso ESSERE',
     duration: '50–60 min',
-    price: '60€',
-    priceNote: "Possiamo strutturare pacchetti stagionali per mantenere la pelle vitale tutto l'anno.",
     about: [
       {
         heading: 'Un percorso di bellezza consapevole',
@@ -296,40 +283,50 @@ export const SERVICES: Service[] = [
   },
   {
     slug: 'stone-massage',
-    title: 'Stone massage',
-    subtitle: 'Il calore delle pietre per sciogliere tensioni e ritrovare equilibrio.',
+    title: 'Stone massage con pietre calde',
+    subtitle: 'Il calore delle pietre per sciogliere le tensioni e ritrovare calma, soprattutto nei mesi freddi.',
     cardTitle: 'Stone massage',
     cardDescription: 'Massaggio con pietre calde per sciogliere tensioni e favorire il rilassamento.',
     image: '/hot-stone-massage-benefits.png',
-    metaTitle: 'Stone massage',
-    description: 'Massaggio con pietre calde per sciogliere tensioni e favorire un profondo rilassamento.',
-    keywords: ['Massaggio', 'San Bonifacio', 'professionisti'],
-    waMessage: 'Prenotazione Stone massage',
+    metaTitle: 'Stone massage con pietre calde a San Bonifacio (VR)',
+    description:
+      'Hot stone massage a San Bonifacio (VR): massaggio con pietre calde di basalto e oli per sciogliere le tensioni di schiena e spalle e concederti un’ora di rilassamento profondo.',
+    keywords: [
+      'stone massage',
+      'hot stone massage',
+      'massaggio con pietre calde',
+      'massaggio pietre calde San Bonifacio',
+      'stone massage Verona',
+    ],
+    waMessage: 'Ciao Danya, vorrei prenotare uno stone massage',
     duration: '60 min',
-    price: '60€',
-    priceNote: 'Possiamo proporre cicli dedicati per un rilascio graduale delle tensioni.',
     about: [
       {
         heading: "Cos'è lo stone massage",
-        text: "Il massaggio con pietre calde utilizza pietre di basalto vulcanico riscaldate tra 35 e 70°C per sciogliere le tensioni muscolari. Le pietre vengono posizionate lungo la colonna, sui chakra o sulle zone doloranti, scivolando sulla pelle con oli essenziali che amplificano l'effetto terapeutico.",
+        text: 'Lo stone massage, o hot stone massage, è un massaggio che unisce le mani e il calore di pietre di basalto lisce, riscaldate in acqua a una temperatura controllata. Le pietre vengono appoggiate lungo la schiena e fatte scivolare sulla pelle con un olio da massaggio: il calore entra in profondità e aiuta i muscoli a lasciarsi andare più facilmente.',
+      },
+      {
+        heading: 'Perché il calore fa bene alle tensioni',
+        text: 'Quando siamo stanchi o sotto pressione, spalle, collo e schiena si irrigidiscono quasi senza accorgercene. Il calore delle pietre scalda i tessuti e invita il corpo a rilassarsi, mentre il ritmo lento del massaggio aiuta anche la mente a rallentare. È un trattamento particolarmente piacevole in autunno e in inverno, quando il freddo ci fa stare più contratti.',
       },
     ],
     benefits: {
-      title: 'Benefici principali',
+      title: 'Cosa può offrirti',
       items: [
         'Rilassamento profondo di corpo e mente',
-        'Decontratturazione muscolare e miglioramento della circolazione',
-        'Riduzione di infiammazioni, dolori muscolari e articolari',
-        'Eliminazione delle tossine e pelle più levigata',
-        'Supporto contro stress, ansia, insonnia e stanchezza generale',
+        'Meno rigidità e tensione in schiena, spalle e collo',
+        'Una piacevole sensazione di calore che avvolge tutto il corpo',
+        'Un aiuto a staccare dallo stress e a riposare meglio',
+        'Un’ora tutta per te, lontano dalla fretta di tutti i giorni',
       ],
     },
-    how: 'Il trattamento dura circa 60 minuti. Alterna pietre calde e fresche per stimolare la circolazione; il calore avvolge il corpo mentre il massaggio con oli aromatici induce un profondo benessere fisico e mentale.',
+    how: 'Il trattamento dura circa 60 minuti. Prima verifichiamo insieme come stai e se ci sono zone da trattare con più attenzione. Poi le pietre calde vengono posizionate e fatte scivolare sul corpo con un olio da massaggio, alternate alle manualità classiche. La temperatura viene sempre provata sulla pelle e adattata a come ti senti.',
     forWho:
-      'Ideale per chi desidera sciogliere contratture, migliorare la circolazione e rilassarsi in modo naturale. Da evitare in caso di problemi cardiaci, fragilità capillare, pelle molto sensibile, gravidanza o infiammazioni acute.',
+      'Per chi accumula tensioni a schiena e spalle, per chi vive un periodo di stress o stanchezza e per chi cerca un momento di calore e calma. Non è indicato in caso di gravidanza, febbre o infiammazioni acute, problemi cardiaci o pressione non controllata, vene varicose o fragilità capillare, ferite, scottature o pelle irritata, e quando la sensibilità al caldo è ridotta, per esempio con alcune forme di diabete. Nel dubbio, chiedi prima al tuo medico. Il massaggio è un trattamento di benessere e non sostituisce cure o terapie.',
     faq: [
-      { q: 'Le pietre sono molto calde?', a: 'La temperatura è sempre controllata per essere confortevole e sicura.' },
-      { q: 'Quali oli vengono usati?', a: 'Oli essenziali naturali scelti in base alle tue esigenze per amplificare il beneficio.' },
+      { q: 'Le pietre sono molto calde?', a: 'No, devono essere piacevoli. La temperatura viene controllata e provata sulla pelle prima di ogni passaggio: se senti troppo caldo basta dirlo.' },
+      { q: 'Quali oli vengono usati?', a: 'Un olio vegetale da massaggio, a cui si possono aggiungere essenze profumate se ti piacciono. Se hai allergie o la pelle sensibile, dimmelo prima del trattamento.' },
+      { q: 'Cosa devo fare dopo?', a: 'Bevi un po’ d’acqua e, se puoi, evita sforzi intensi subito dopo. Molte persone si sentono rilassate e un po’ assonnate: è normale.' },
     ],
   },
 ]
