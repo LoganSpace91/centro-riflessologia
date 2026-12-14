@@ -16,6 +16,79 @@ export type Article = {
 /** Più recenti per primi. Per aggiungere un articolo basta un nuovo oggetto qui. */
 export const ARTICLES: Article[] = [
   {
+    slug: 'stress-natalizio',
+    title: 'Stress natalizio: come arrivare alle feste senza esaurirsi',
+    description:
+      'Regali, cene, conti, parenti e lavoro da chiudere: perché a dicembre ci sentiamo più stanchi e tesi, e piccoli gesti pratici per vivere le feste con più calma, anche quando sono un periodo difficile.',
+    keywords: [
+      'stress natalizio',
+      'stress feste di Natale',
+      'come sopravvivere al Natale',
+      'malinconia a Natale',
+      'rilassarsi durante le feste',
+      'massaggio San Bonifacio',
+    ],
+    date: '2026-12-14',
+    image: '/images/natale-relax.jpg',
+    service: 'stone-massage',
+    intro:
+      'Dicembre dovrebbe essere il mese più sereno dell’anno, eppure per molti è il più faticoso: la lista dei regali, il lavoro da chiudere prima delle ferie, le cene una dopo l’altra, i conti, le aspettative di tutti. Arriviamo alla vigilia già stanchi e a gennaio ci chiediamo dove siano finite le feste. Non deve per forza andare così.',
+    sections: [
+      {
+        heading: 'Perché a dicembre siamo più stanchi',
+        paragraphs: [
+          'Lo stress natalizio non nasce da una cosa sola, ma da tante piccole cose che si sommano proprio nel periodo in cui avremmo più bisogno di riposo:',
+        ],
+        list: [
+          'Le giornate corte e il freddo, che già di loro ci tolgono energia.',
+          'Il lavoro da chiudere entro fine anno, spesso con scadenze tutte insieme.',
+          'Regali, spese e organizzazione: tante decisioni piccole che stancano la mente.',
+          'Cene, pranzi e auguri in serie, con meno sonno e pasti più pesanti.',
+          'L’idea che tutto debba essere perfetto: la casa, la tavola, l’atmosfera, l’umore.',
+        ],
+      },
+      {
+        heading: 'I segnali da non ignorare',
+        paragraphs: [
+          'Il corpo di solito ci avvisa prima della testa. Se in questi giorni ti riconosci in qualcuno di questi segnali, è il momento di rallentare un po’:',
+        ],
+        list: [
+          'Spalle e collo rigidi, mascella serrata, mal di testa a fine giornata.',
+          'Sonno leggero o difficoltà ad addormentarsi con la lista delle cose da fare in testa.',
+          'Irritabilità per piccole cose, poca pazienza con chi ti sta vicino.',
+          'Stanchezza che non passa, voglia di dolci e caffè per tirare avanti.',
+        ],
+      },
+      {
+        heading: 'Sette gesti pratici per vivere meglio le feste',
+        paragraphs: ['Non serve rivoluzionare il Natale. Bastano alcune scelte semplici, decise prima che sia il calendario a decidere per te:'],
+        list: [
+          'Scrivi tutto su un foglio e scegli cosa togliere: non ogni invito va accettato, non ogni tradizione va rispettata alla lettera.',
+          'Fissa un budget per i regali e rispettalo: meno pensieri a gennaio.',
+          'Dividi i compiti: chi cucina, chi apparecchia, chi sparecchia. Il Natale è di tutti, anche la fatica.',
+          'Proteggi il sonno: almeno qualche sera a letto presto, anche in mezzo alle feste.',
+          'Tra un pranzo e l’altro, una camminata all’aria aperta e pasti più leggeri.',
+          'Ritagliati ogni giorno dieci minuti solo per te, senza telefono: un tè caldo, una doccia lunga, qualche respiro lento.',
+          'Lascia andare la perfezione: le feste che ricordiamo non sono quelle impeccabili, ma quelle in cui eravamo presenti.',
+        ],
+      },
+      {
+        heading: 'Quando le feste non sono un periodo felice',
+        paragraphs: [
+          'Non per tutti il Natale è gioia. C’è chi lo vive con la mancanza di qualcuno, chi è solo, chi sta attraversando un momento difficile e sente ancora di più il contrasto con le luci e gli auguri. Un po’ di malinconia in questo periodo è più comune di quanto si pensi, e non c’è niente di sbagliato.',
+          'Concediti di vivere le feste a modo tuo, anche più in piccolo, e cerca la compagnia delle persone con cui stai bene davvero. Se la tristezza è forte, dura da settimane o ti toglie la voglia di fare le cose di sempre, parlane con il tuo medico o con uno psicologo: chiedere aiuto è un gesto di cura, non di debolezza.',
+        ],
+      },
+      {
+        heading: 'Un’ora di calore tutta per te',
+        paragraphs: [
+          'In mezzo alla corsa di dicembre, fermarsi un’ora può sembrare un lusso. In realtà è spesso quello che ci permette di arrivare alle feste con più energia e meno tensione addosso.',
+          'Lo stone massage, con il calore delle pietre che scioglie spalle e schiena, è un trattamento particolarmente adatto ai mesi freddi; la riflessologia plantare aiuta a rallentare e a lasciare andare i pensieri. Non sono una soluzione allo stress, ma possono essere il tuo modo di dire “adesso tocca a me”, prima o dopo le feste.',
+        ],
+      },
+    ],
+  },
+  {
     slug: 'riflessologia-plantare-benefici-controindicazioni',
     title: 'Riflessologia plantare: benefici, controindicazioni e a cosa serve davvero',
     description:
